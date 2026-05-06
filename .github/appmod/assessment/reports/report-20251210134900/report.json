@@ -1,0 +1,1405 @@
+{
+  "version": "1.0.0",
+  "producer": "Java AppCAT CLI",
+  "metadata": {
+    "analysisStartTime": "2025-12-10T18:49:00.067451Z",
+    "analysisEndTime": "2025-12-10T18:59:16.584322Z",
+    "privacyMode": "Protected",
+    "privacyModeHelpUrl": "https://aka.ms/appcat-privacy-mode",
+    "targetIds": [
+      "azure-container-apps",
+      "azure-aks",
+      "azure-appservice"
+    ],
+    "targetDisplayNames": [
+      "Azure Container Apps",
+      "Azure Kubernetes Service",
+      "Azure App Service"
+    ],
+    "capabilities": [],
+    "os": [],
+    "id": "20251210134900",
+    "name": "Report_20251210134900",
+    "status": "completed",
+    "domains": [
+      "cloud-readiness",
+      "java-upgrade"
+    ],
+    "mode": "issue-only"
+  },
+  "summary": {
+    "totalProjects": 1,
+    "totalIssues": 13,
+    "totalIncidents": 92,
+    "totalEffort": 37,
+    "charts": {
+      "severity": {
+        "mandatory": 7,
+        "optional": 2,
+        "potential": 1,
+        "information": 82
+      },
+      "category": {
+        "containerization": 1,
+        "framework-upgrade": 4,
+        "openliberty-migration": 4
+      }
+    },
+    "security": {}
+  },
+  "projects": [
+    {
+      "path": ".",
+      "issues": 13,
+      "storyPoints": 37,
+      "properties": {
+        "appName": "spring-petclinic",
+        "jdkVersion": "21",
+        "frameworks": [
+          "Spring Boot",
+          "Spring"
+        ],
+        "languages": [
+          "Java",
+          "JavaScript"
+        ],
+        "tools": [
+          "Maven",
+          "NodeJs"
+        ]
+      },
+      "incidents": [
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "7b2e693e-283d-4537-ab7e-19fecfe491ac",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 104,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "258e4122-838c-4893-a231-fca5f9120725",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 49,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "openliberty-database-00002",
+          "incidentId": "26e5f6c1-3048-4aa3-9109-ccad8e39a0ee",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaOwnerRepositoryImpl.java",
+          "locationKind": "File",
+          "line": 20,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "openliberty-database-00002",
+          "incidentId": "1d5d6ced-f84c-48e0-be87-18c09f04d17d",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetRepositoryImpl.java",
+          "locationKind": "File",
+          "line": 20,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "openliberty-database-00002",
+          "incidentId": "f9fab698-de83-4a87-81c8-4abb992495bb",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaVetRepositoryImpl.java",
+          "locationKind": "File",
+          "line": 20,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "openliberty-database-00002",
+          "incidentId": "dcae305c-3beb-4de3-a93c-dd90c43f4811",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaVisitRepositoryImpl.java",
+          "locationKind": "File",
+          "line": 20,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "jakarta-ee-version-01000",
+          "incidentId": "cd473a8b-0687-4f65-a353-690410ff00c1",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 66,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "jakarta-ee-version-01000",
+          "incidentId": "d6dc0cc8-267b-4bc7-9e1f-7017c8c3554a",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 79,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "dockerfile-00000",
+          "incidentId": "0969888c-2d44-4173-b48d-13a51b0fe9a9",
+          "location": "",
+          "locationKind": "",
+          "targets": {
+            "azure-aks": {
+              "effort": 1,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=cloud-readiness"
+          ]
+        },
+        {
+          "ruleId": "discover-maven-xml",
+          "incidentId": "623b0472-00ae-482a-a9be-3f073bcf2431",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "3bd158cc-6dab-469d-b7c6-df53fbf50354",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "f61b8046-0a8e-438d-86c3-7cdd33fbdcbb",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "cd2e66a3-f1ee-499e-8329-d1d8297c7809",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Owner.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "f1ecdd69-4efe-441b-a94d-08ff5d8b97c2",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "9d2f26b6-7dcc-4103-ab95-9d4f377cde38",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Pet.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "c7a40713-6a28-46f2-b7fe-fd8586f4e578",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/PetType.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "4b291e3b-8059-4c92-9369-9d2a177f8232",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Specialty.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "19037eed-9a83-42da-adab-e0c347ec3c94",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Vet.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "639876d5-c417-443e-9083-e9b489b344f9",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Vets.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "029016eb-dbea-4921-80fd-c3fee3e4df19",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Visit.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "b1425033-5be5-4827-bc9c-0bbeea07f642",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/package-info.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "74535e78-30e3-4582-bfd6-e7c7f270d131",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/OwnerRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "a95d26ee-596c-4215-9ef5-69e5c570a727",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/PetRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "726f2983-056c-42dc-9393-ee22ebcc3315",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/VetRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "9545b61f-0581-4fc9-ace8-e0c53762cf99",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/VisitRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "5de09dea-7c9b-47b9-a22c-87e7874cf340",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcOwnerRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "6953d7fd-663c-4b4c-b429-f289fc4f1624",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcPet.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "14a8319f-8649-499b-aeed-297b634496ec",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcPetRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "197d7d74-d535-4107-b2d3-3cc5a60444db",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcPetRowMapper.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "20b46919-9995-4bf3-b324-f1d597713cdb",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcPetVisitExtractor.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "ece90053-548d-4fcb-9191-40924a6441c6",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcVetRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "a7d7ef4c-9202-4c1f-a4f5-080eb5c595c4",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcVisitRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "873e2fdc-39c7-4c36-af7a-cddfba09c951",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/JdbcVisitRowMapper.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "1a4363ae-7a38-4d05-a233-a5d4740f527a",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jdbc/package-info.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "34b400fb-0726-47c3-a680-c7fff4f32cde",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaOwnerRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "16fcdfc1-fdf5-4120-8f56-c985d31f8155",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "e7ed73a3-af5e-45da-8d2b-ae4484d38247",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaVetRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "677480c6-5462-4315-8584-f74dee0c2020",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaVisitRepositoryImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "43f718cf-de17-48d0-9bc9-7523bb415866",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/jpa/package-info.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "49ac112c-fe80-4181-9332-c8a925987d3b",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataOwnerRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "ea95334b-0187-4448-9c4b-d6722dadd8b2",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "86d6398d-524f-4ad7-bcbf-49e0d65eb134",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataVetRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "2283a356-cd9a-43dd-b4b2-124373638e21",
+          "location": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataVisitRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "85f6ffcb-a408-47d2-9a47-f7ee48ef2577",
+          "location": "src/main/java/org/springframework/samples/petclinic/service/ClinicService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "c5c3f539-f0d3-4316-adf6-6f0beec35d99",
+          "location": "src/main/java/org/springframework/samples/petclinic/service/ClinicServiceImpl.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "42f69bff-3b38-4221-ad87-5245815effc8",
+          "location": "src/main/java/org/springframework/samples/petclinic/util/CallMonitoringAspect.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "b3b173cc-2723-4d69-8e95-474ac17a862b",
+          "location": "src/main/java/org/springframework/samples/petclinic/util/DateTimePersistenceConverter.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "dc382eba-ecc6-4c38-b625-313f9004f0b4",
+          "location": "src/main/java/org/springframework/samples/petclinic/util/EntityUtils.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "e3e41f64-01ad-4e77-b2a1-e778a7bbeae6",
+          "location": "src/main/java/org/springframework/samples/petclinic/util/LocalDatePersistenceConverter.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "9b39fb47-5487-43be-9589-b0924a82214e",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/CrashController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "025cecff-516c-42d0-82ce-584162d4cf6b",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/OwnerController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "64f6af24-e763-4a86-a53c-b0bb1ee4715a",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/PetController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "8ce059aa-aa4b-42f8-8837-83a3930bad55",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/PetTypeFormatter.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "d0e3ce6c-ad72-41f9-bfb5-fc36d333f36b",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/PetValidator.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "2b5b4b45-e81c-4f42-8381-cdc3e433158d",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/VetController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "183246d6-b7a8-42a5-98aa-43837914c68d",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/VisitController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "39005bfa-73b7-44a5-a03e-078157058bb6",
+          "location": "src/main/java/org/springframework/samples/petclinic/web/package-info.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "3de8d982-6e9d-40c0-949c-8f627e0b7c97",
+          "location": "src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "ada33810-fa7b-4768-83c1-4049b659882e",
+          "location": "src/test/java/org/springframework/samples/petclinic/service/AbstractClinicServiceTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "7efc0c74-86b5-407e-a1fa-5207d309fc62",
+          "location": "src/test/java/org/springframework/samples/petclinic/service/ClinicServiceJdbcTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "339e9098-37ac-46f8-94b2-37b1ff5a853a",
+          "location": "src/test/java/org/springframework/samples/petclinic/service/ClinicServiceJpaTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "dfc034ec-adbc-4ff0-894a-cfa1e4e8b29a",
+          "location": "src/test/java/org/springframework/samples/petclinic/service/ClinicServiceSpringDataJpaTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "9a2aa791-0dcf-4316-a2f5-d1a6517504da",
+          "location": "src/test/java/org/springframework/samples/petclinic/web/VetControllerTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "872718e3-8d55-4fa7-a0cc-7c398dc7887c",
+          "location": "sonar-project.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "d97998db-2292-4023-a98f-f3014c215378",
+          "location": "src/main/resources/messages/messages.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "35ea0d7a-a449-4fe0-af11-c6cd68a7559b",
+          "location": "src/main/resources/messages/messages_de.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "cdbba773-ca90-4c44-a7e8-a313989ad772",
+          "location": "src/main/resources/messages/messages_en.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "de680083-6da4-4a07-8d1c-51c7dabe9286",
+          "location": "src/main/resources/spring/data-access.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-spring-configuration",
+          "incidentId": "8fce349e-09b8-4e87-a302-682e70cb2e80",
+          "location": "src/main/resources/spring/business-config.xml",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-spring-configuration",
+          "incidentId": "720d0fb0-b053-4c1f-9621-5bc69dea248e",
+          "location": "src/main/resources/spring/datasource-config.xml",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-spring-configuration",
+          "incidentId": "f7f607af-e080-4e6f-967d-881a2c5ff609",
+          "location": "src/main/resources/spring/mvc-core-config.xml",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-spring-configuration",
+          "incidentId": "9af2621b-58d4-4439-a8a0-4d8b248016ed",
+          "location": "src/main/resources/spring/mvc-view-config.xml",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-spring-configuration",
+          "incidentId": "287a274d-9b3c-4632-9792-d6cd0b421b1a",
+          "location": "src/main/resources/spring/tools-config.xml",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-web-01100",
+          "incidentId": "5e0a6327-4330-4bad-be3f-5af6fab58a72",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "non-xml-technology-usage-20000",
+          "incidentId": "5e4d46de-8011-49c1-9a1f-b404d53e9c06",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "javaee-technology-usage-00210",
+          "incidentId": "80c73101-71db-4ee9-9a24-75400ab0bae2",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "javaee-technology-usage-00110",
+          "incidentId": "58776815-735b-4394-ae61-04e7b77c5e4d",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Owner.java",
+          "locationKind": "File",
+          "line": 30,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "javaee-technology-usage-00110",
+          "incidentId": "07fa1cd3-0310-48f2-8389-a5adf79304c5",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Owner.java",
+          "locationKind": "File",
+          "line": 29,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "javaee-technology-usage-00110",
+          "incidentId": "a644cd50-7cf7-4943-bad6-3ab3f98e456a",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "locationKind": "File",
+          "line": 20,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "javaee-technology-usage-00110",
+          "incidentId": "3e0262ea-ab5f-445c-b0f1-3ee34cda68bb",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Visit.java",
+          "locationKind": "File",
+          "line": 23,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "2827a79a-315e-48b3-bd32-04c998e871db",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Owner.java",
+          "locationKind": "File",
+          "line": 44,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "fb6cd673-5bb7-4c3e-b22c-988586604c39",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Pet.java",
+          "locationKind": "File",
+          "line": 45,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "ac1a067b-820d-41b4-801d-c4eea434c7fa",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/PetType.java",
+          "locationKind": "File",
+          "line": 25,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "6e8d4cc4-d5dc-420b-94a8-3223531bf1e3",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Specialty.java",
+          "locationKind": "File",
+          "line": 26,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "58dccc04-e0bb-40b6-80e9-107240d2fb35",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Vet.java",
+          "locationKind": "File",
+          "line": 43,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "1458c6d5-d3d9-4df1-aa96-d3d5cc34f77c",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Visit.java",
+          "locationKind": "File",
+          "line": 33,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "2edd4acf-4cc5-473c-b545-178775852977",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Owner.java",
+          "locationKind": "File",
+          "line": 45,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "75c06ce7-ef01-4e04-b725-46fe44ffadf9",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Pet.java",
+          "locationKind": "File",
+          "line": 46,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "ea0ffeb0-8478-4fa7-8a73-ef922b337d0f",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/PetType.java",
+          "locationKind": "File",
+          "line": 26,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "4661ba17-59dd-4758-a2c1-a799719db2c0",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Specialty.java",
+          "locationKind": "File",
+          "line": 27,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "7bc1ae47-8936-4719-927e-a85bc6311a59",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Vet.java",
+          "locationKind": "File",
+          "line": 44,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "93239d4a-eb3f-471f-aac8-0cbed8f98fcb",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/Visit.java",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "discover-java-files": {
+      "id": "discover-java-files",
+      "description": "",
+      "title": "Java source files",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Java Source"
+      ]
+    },
+    "discover-maven-xml": {
+      "id": "discover-maven-xml",
+      "description": "",
+      "title": "Maven XML file",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Maven XML"
+      ]
+    },
+    "discover-properties-file": {
+      "id": "discover-properties-file",
+      "description": "",
+      "title": "Properties file",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Properties"
+      ]
+    },
+    "discover-spring-configuration": {
+      "id": "discover-spring-configuration",
+      "description": "",
+      "title": "Spring XML Configuration",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Spring XML"
+      ]
+    },
+    "dockerfile-00000": {
+      "id": "dockerfile-00000",
+      "description": "No Dockerfile was found in the project. This suggests the application may not yet be containerized. \nConsider creating a Dockerfile to enable container-based replatforming to Azure services such as Azure Container Apps or AKS.",
+      "title": "No Dockerfile found",
+      "severity": "mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://www.baeldung.com/java-dockerize-app",
+          "title": "Dockerizing a Java Application"
+        }
+      ],
+      "labels": [
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "capability=containerization",
+        "source",
+        "domain=cloud-readiness",
+        "category=containerization",
+        "containerization",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "jakarta-ee-version-01000": {
+      "id": "jakarta-ee-version-01000",
+      "description": "Your application is not using the latest Jakarta EE version. \nUpgrading to the latest stable version ensures better performance, security, and compatibility with modern tools.\n  1. Pick a Supported Version: Review the Jakarta EE release versions and choose an actively supported version.\n  2. Update Your Project: Change the Jakarta EE version in your pom.xml or build.gradle.\n  3. Fix Compatibility Issues: Update deprecated code, replace removed features, and ensure dependencies are compatible with the new Jakarta EE version.\n  4. Thoroughly Test: Run unit, integration, and end-to-end tests to make sure everything still works after the upgrade.",
+      "title": "Jakarta EE version not latest stable",
+      "severity": "optional",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://jakarta.ee/release/",
+          "title": "Jakarta EE Release Versions"
+        },
+        {
+          "url": "https://jakarta.ee/specifications/platform/",
+          "title": "Jakarta EE Platforms"
+        }
+      ],
+      "labels": [
+        "source=jakarta-ee",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=java-upgrade",
+        "category=framework-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "javaee-technology-usage-00110": {
+      "id": "javaee-technology-usage-00110",
+      "description": "",
+      "title": "Bean Validation",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Bean Validation"
+      ]
+    },
+    "javaee-technology-usage-00210": {
+      "id": "javaee-technology-usage-00210",
+      "description": "",
+      "title": "Bean Validation",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Validation=Bean Validation",
+        "tag=Store=Bean Validation",
+        "tag=Java EE=Bean Validation"
+      ]
+    },
+    "non-xml-technology-usage-20000": {
+      "id": "non-xml-technology-usage-20000",
+      "description": "",
+      "title": "Properties",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Sustain=Properties",
+        "tag=Embedded=Properties",
+        "tag=Other=Properties"
+      ]
+    },
+    "openliberty-database-00002": {
+      "id": "openliberty-database-00002",
+      "description": "Detected JPA EntityManager usage that will require configuration updates when migrating to Azure.\n\n**Migration Considerations:**\n* **Persistence Configuration**: Ensure your persistence.xml is properly configured for Azure database services\n* **Connection Pooling**: Use cloud-optimized connection pools like HikariCP for better performance\n* **Resilience Patterns**: Implement retry logic and circuit breakers for database operations\n* **High Availability**: Consider using read replicas with appropriate transaction isolation levels\n* **Security**: Use managed identity or Azure Key Vault for database authentication\n\n**Implementation Steps:**\n1. Update persistence.xml with Azure-compatible configurations\n2. Configure HikariCP connection pooling for optimal cloud performance\n3. Implement proper exception handling and retry mechanisms\n4. Set up monitoring and health checks for database connectivity\n",
+      "title": "Detect EntityManager usage in application code",
+      "severity": "mandatory",
+      "effort": 5,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/developer/java/spring-framework/configure-spring-data-jpa-with-azure-sql-server",
+          "title": "JPA and Hibernate on Azure"
+        },
+        {
+          "url": "https://github.com/brettwooldridge/HikariCP#configuration-knobs-baby",
+          "title": "HikariCP Connection Pool Configuration"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/develop-overview",
+          "title": "Azure SQL Database connectivity best practices"
+        }
+      ],
+      "labels": [
+        "source=java-ee",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=cloud-readiness",
+        "category=openliberty-migration",
+        "openliberty",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "spring-boot-to-azure-spring-boot-version-01000": {
+      "id": "spring-boot-to-azure-spring-boot-version-01000",
+      "description": "The application is using the End of OSS Support of Spring Boot Version. \nWith the officially supported new versions from Spring, you can get the best experience. Here are some steps you can take to update your application to the latest version of Spring Boot:\n\n* Choose a **supported Spring Boot version**: Check out Spring Boot Support Versions, determine the most suitable supported Spring Boot version.\\n\\n\n\n* **Update Spring Boot version**: Update the Spring Boot version of your application. There are automated tools like Rewrite to help you with the migration.\n\n* **Address code compatibility**: Review your application's codebase for any potential compatibility issues with the target Spring Boot version. Update deprecated APIs or features, address any language or library changes, and ensure that your code follows best practices and standards.\n\n* **Test thoroughly**: Execute a comprehensive testing process to verify the compatibility and functionality of your application with the new Spring Boot version. Perform unit tests, integration tests, and system tests to validate that all components and dependencies work as expected.\"",
+      "title": "Spring Boot Version is End of OSS Support",
+      "severity": "mandatory",
+      "effort": 5,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-boot-to-azure-container-apps",
+          "title": "Migrate Spring Boot applications to Azure Container Apps"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/container-apps/java-microservice-get-started?tabs=azure-cli",
+          "title": "Launch your first Java microservice application with managed Java components in Azure Container Apps"
+        },
+        {
+          "url": "https://spring.io/projects/spring-boot/#support",
+          "title": "Spring Boot Supported Versions"
+        },
+        {
+          "url": "https://github.com/spring-projects/spring-boot/wiki/Supported-Versions",
+          "title": "Spring Boot Support Policy"
+        }
+      ],
+      "labels": [
+        "source=springboot",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=java-upgrade",
+        "category=framework-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "technology-usage-database-01200": {
+      "id": "technology-usage-database-01200",
+      "description": "",
+      "title": "JPA Queries",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=Store=JPA named queries",
+        "tag=Persistence=JPA named queries",
+        "tag=Java EE=JPA named queries"
+      ]
+    },
+    "technology-usage-web-01100": {
+      "id": "technology-usage-web-01100",
+      "description": "The application uses Java Server Pages",
+      "title": "Embedded technology - Java Server Pages",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "discovery",
+        "tag=View=JSP Page",
+        "tag=Web=JSP Page",
+        "tag=Java EE=JSP Page"
+      ]
+    }
+  },
+  "security": []
+}
