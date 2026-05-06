@@ -19,6 +19,8 @@
         <!-- Spring -->
         <spring-boot.version>3.5.3</spring-boot.version>
 
+        <!-- CVE-2026-24400: assertj-core XXE vulnerability fixed in 3.27.7 -->
+        <assertj.version>3.27.7</assertj.version>
 
         <!-- Java EE / Java SE dependencies -->
         <tomcat.version>10.1.24</tomcat.version>
