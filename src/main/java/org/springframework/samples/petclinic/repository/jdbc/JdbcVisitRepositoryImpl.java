@@ -73,7 +73,7 @@ public class JdbcVisitRepositoryImpl implements VisitRepository {
     private MapSqlParameterSource createVisitParameterSource(Visit visit) {
         return new MapSqlParameterSource()
             .addValue("id", visit.getId())
-            .addValue("visit_date", visit.getDate().toDate())
+            .addValue("visit_date", java.sql.Date.valueOf(visit.getDate()))
             .addValue("description", visit.getDescription())
             .addValue("pet_id", visit.getPet().getId());
     }

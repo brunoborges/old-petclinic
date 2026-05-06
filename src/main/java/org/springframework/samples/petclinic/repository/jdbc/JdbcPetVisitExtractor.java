@@ -15,40 +15,41 @@
  */
 package org.springframework.samples.petclinic.repository.jdbc;
 
-import org.springframework.data.jdbc.core.OneToManyResultSetExtractor;
 import org.springframework.jdbc.core.ResultSetExtractor;
 import org.springframework.samples.petclinic.model.Visit;
 
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
 /**
- * {@link ResultSetExtractor} implementation by using the
- * {@link OneToManyResultSetExtractor} of Spring Data Core JDBC Extensions.
+ * {@link ResultSetExtractor} implementation that maps a LEFT OUTER JOIN result set
+ * between pets and visits into a list of {@link JdbcPet} objects with their visits populated.
  */
-public class JdbcPetVisitExtractor extends
-    OneToManyResultSetExtractor<JdbcPet, Visit, Integer> {
+public class JdbcPetVisitExtractor implements ResultSetExtractor<List<JdbcPet>> {
 
-    public JdbcPetVisitExtractor() {
-        super(new JdbcPetRowMapper(), new JdbcVisitRowMapper());
-    }
+    private final JdbcPetRowMapper petRowMapper = new JdbcPetRowMapper();
+    private final JdbcVisitRowMapper visitRowMapper = new JdbcVisitRowMapper();
 
     @Override
-    protected Integer mapPrimaryKey(ResultSet rs) throws SQLException {
-        return rs.getInt("pets.id");
-    }
-
-    @Override
-    protected Integer mapForeignKey(ResultSet rs) throws SQLException {
-        if (rs.getObject("visits.pet_id") == null) {
-            return null;
-        } else {
-            return rs.getInt("visits.pet_id");
+    public List<JdbcPet> extractData(ResultSet rs) throws SQLException {
+        Map<Integer, JdbcPet> petMap = new LinkedHashMap<>();
+        while (rs.next()) {
+            int petId = rs.getInt("pets.id");
+            JdbcPet pet = petMap.get(petId);
+            if (pet == null) {
+                pet = petRowMapper.mapRow(rs, petMap.size());
+                petMap.put(petId, pet);
+            }
+            // add visit only if there is one (LEFT OUTER JOIN may have NULL visit row)
+            if (rs.getObject("pet_id") != null) {
+                Visit visit = visitRowMapper.mapRow(rs, 0);
+                pet.addVisit(visit);
+            }
         }
-    }
-
-    @Override
-    protected void addChild(JdbcPet root, Visit child) {
-        root.addVisit(child);
+        return new ArrayList<>(petMap.values());
     }
 }
